@@ -12,4 +12,4 @@
 
 ### Launching
 1. Compile mod in **Release** or **Debug** mode.
-2. **Debug** tab > **Start Debugging**.
+2. Press **Local Windows Debugger** or go to **Debug** tab > **Start Debugging**.
