@@ -8,5 +8,4 @@
 
 ### TODO:
 * VPC file for game shaders;
-* VPC file for shader lib;
 * More fixes.
