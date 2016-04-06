@@ -9,3 +9,8 @@
 ### TODO:
 * VPC file for game shaders;
 * More fixes.
+
+***
+
+### NOTE:
+The only platform which is supported is Win32.
